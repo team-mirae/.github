@@ -1,16 +1,82 @@
-# Connecting humans to computers.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/team-mirae/main/assets/logos/lockup-horizontal-on-ink.svg">
+    <img src="https://raw.githubusercontent.com/team-mirae/team-mirae/main/assets/logos/lockup-horizontal.svg" alt="Mirae Research" width="320">
+  </picture>
+</p>
 
-We make keyboard input methods, terminals, groupware, etc.
+<p align="center"><strong>Software for a better tomorrow.</strong></p>
 
-## bada
+<p align="center">
+  We connect humans to computers: keyboard input methods, keyboard firmware, and tools that let agents do the work alongside you.
+</p>
 
-[bada](https://github.com/team-mirae/bada), our flagship IME is built to be open source.
+<p align="center">
+  <a href="https://teammirae.com">teammirae.com</a> · <a href="mailto:company@teammirae.com">company@teammirae.com</a>
+</p>
 
-We design our input methods and products in accordance with the bada-compatible contract.
+---
 
-## business
+## Products
 
-- email: `company@teammirae.com` (en/ko)
-- website: [teammirae.com](https://teammirae.com)
+<table>
+  <tr>
+    <td width="88" align="center" valign="top">
+      <a href="https://github.com/team-mirae/bada"><img src="https://raw.githubusercontent.com/team-mirae/bada/dev-latest/docs/logo/bada-icon.svg" width="64" alt="bada"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/bada">bada</a> <sub>바다 · バダ</sub></h3>
+      Our flagship input method for Korean, Japanese and English on JIS keyboards. One engine, a harness for macOS, Windows, Linux (Fcitx5) and the web, and a command line. Engines and harnesses talk through the open <a href="https://github.com/team-mirae/bada/blob/dev-latest/docs/bada-compatible-v2.md">bada-compatible</a> standard.
+      <br><br>
+      <a href="https://bada.teammirae.com">Try it in a browser</a> · <a href="https://github.com/team-mirae/bada/releases">Releases</a>
+      <br><br>
+      <sub>Previous generation: <a href="https://github.com/team-mirae/bada-ime">bada ime</a>, with <a href="https://github.com/team-mirae/bada-compatible">bada-compatible v1</a>, <a href="https://github.com/team-mirae/bada-windows">bada-windows</a> and <a href="https://github.com/team-mirae/bada-linux">bada-linux</a>.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="88" align="center" valign="top">
+      <a href="https://github.com/team-mirae/ikarosu">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/ikarosu/main/docs/logo/ikarosu-icon-dark.svg">
+          <img src="https://raw.githubusercontent.com/team-mirae/ikarosu/main/docs/logo/ikarosu-icon-light.svg" width="64" alt="ikarosu">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/ikarosu">ikarosu</a> <sub>イカロス</sub></h3>
+      Custom firmware for the HHKB Professional HYBRID Type-S (JIS). True NKRO over USB, a US-ANSI compatibility mode that keeps JIS legends faithful, Bluetooth with up to four hosts, physical-presence confirmation before keymap writes, and direct language-key delivery to bada. Remap with the <a href="https://ikarosu.teammirae.com">official tool</a> or any Vial-compatible tool.
+      <br><br>
+      <sub>Related: <a href="https://github.com/team-mirae/openhhkb">openhhkb</a>, an open-source remapper for the HHKB Studio and Professional Hybrid Type-S, and <a href="https://github.com/team-mirae/hhkb-hardware">hhkb-hardware</a>, in-depth hardware breakdowns of HHKB models. Both CC0.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="88" align="center" valign="top">
+      <a href="https://musica.teammirae.com"><img src="https://raw.githubusercontent.com/team-mirae/musica/main/brand/mark.svg" width="64" alt="musica"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/musica">musica</a></h3>
+      A classical score editor built for agents. Sessions need no account: open the app, connect your agent to the MCP server, and compose together. Includes an engraver, an organ synthesis engine and the open <a href="https://github.com/team-mirae/musica-file"><code>.musica</code></a> file format (CC0).
+      <br><br>
+      <a href="https://musica.teammirae.com">Open musica</a> · MCP server: <code>https://musica.teammirae.com/mcp</code>
+    </td>
+  </tr>
+</table>
 
-*Mirae Research, the company behind team-mirae, is a registered business in South Korea.*
+## Utilities for everyone
+
+| | |
+| --- | --- |
+| [**markdown.teammirae.com**](https://markdown.teammirae.com) | A private Markdown editor with live preview. Documents stay in your browser: no server, no account, no upload. GitHub-flavoured Markdown, export to `.md`, `.html` or PDF, works offline. [Source](https://github.com/team-mirae/markdown) (CC0) |
+
+## Brand assets
+
+| | |
+| --- | --- |
+| [**team-mirae**](https://github.com/team-mirae/team-mirae) | Corporate identity of Mirae Research: guidelines, design tokens and logo files (EN, 국문, 日本語) |
+| [**icx**](https://github.com/team-mirae/icx) | Brand identity of Inner Circle Excavations `<ICX>`, an EVE Online alliance. Homepage: [icx.teammirae.com](https://icx.teammirae.com) |
+
+Brand assets are public for reference, not open source. Use them only as each repository's usage policy allows.
+
+---
+
+<sub>Mirae Research (미래 리서치) is a registered business in South Korea. 미래 리서치 · 사업자등록번호 726-15-02574</sub>
