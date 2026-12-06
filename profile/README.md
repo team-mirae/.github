@@ -67,6 +67,7 @@
 | | |
 | --- | --- |
 | [**markdown.teammirae.com**](https://markdown.teammirae.com) | A private Markdown editor with live preview. Documents stay in your browser: no server, no account, no upload. GitHub-flavoured Markdown, export to `.md`, `.html` or PDF, works offline. [Source](https://github.com/team-mirae/markdown) (CC0) |
+| [**translate-en-ko**](https://github.com/team-mirae/translate-en-ko) | An agent skill for translating between English and Korean in three tones: Business Formal (사업보고서 / 10-K), Business Daily (business brief / sell-side note) and Internet Casual (음슴체). Installs into any agent's skills directory with one shell command. CC0 |
 
 ## Brand assets
 
