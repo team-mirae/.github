@@ -51,13 +51,13 @@
   </tr>
   <tr>
     <td width="88" align="center" valign="top">
-      <a href="https://musica.teammirae.com"><img src="https://raw.githubusercontent.com/team-mirae/musica/main/brand/mark.svg" width="64" height="64" alt="musica"></a>
+      <a href="https://github.com/team-mirae/zenteru"><img src="https://raw.githubusercontent.com/team-mirae/zenteru/main/docs/logo.png" width="64" height="64" alt="zenteru"></a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/team-mirae/musica">musica</a></h3>
-      A classical score editor built for agents. Sessions need no account: open the app, connect your agent to the MCP server, and compose together. Includes an engraver, an organ synthesis engine and the open <a href="https://github.com/team-mirae/musica-file"><code>.musica</code></a> file format (CC0).
+      <h3><a href="https://github.com/team-mirae/zenteru">zenteru</a> <sub>젠테루 · ゼンテール</sub></h3>
+      A macOS terminal with first-class 全角 (zenkaku) support, rendered with Metal. 한글, 日本語 and other wide characters take two cells everywhere, from the grid and cursor to IME preedit and selection. Chrome-style tabs, editing by <a href="https://github.com/team-mirae/zencode">zencode</a> letterblocks, and an iTerm2-style Python plugin API. MIT.
       <br><br>
-      <a href="https://musica.teammirae.com">Open musica</a> · MCP server: <code>https://musica.teammirae.com/mcp</code>
+      <a href="https://github.com/team-mirae/zenteru#install">Install</a> · <a href="https://github.com/team-mirae/zenteru/releases">Releases</a> · <a href="https://github.com/team-mirae/zenteru-plugins">Plugins</a>
     </td>
   </tr>
 </table>
@@ -66,6 +66,7 @@
 
 | | |
 | --- | --- |
+| [**musica**](https://musica.teammirae.com) | A classical score editor built for agents. Sessions need no account: open the app, connect your agent to the MCP server (`https://musica.teammirae.com/mcp`), and compose together. Includes an engraver, an organ synthesis engine and the open [`.musica`](https://github.com/team-mirae/musica-file) file format (CC0). [Source](https://github.com/team-mirae/musica) |
 | [**markdown.teammirae.com**](https://markdown.teammirae.com) | A private Markdown editor with live preview. Documents stay in your browser: no server, no account, no upload. GitHub-flavoured Markdown, export to `.md`, `.html` or PDF, works offline. [Source](https://github.com/team-mirae/markdown) (CC0) |
 | [**translate-en-ko**](https://github.com/team-mirae/translate-en-ko) | An agent skill for translating between English and Korean in three tones: Business Formal (사업보고서 / 10-K), Business Daily (business brief / sell-side note) and Internet Casual (음슴체). Installs into any agent's skills directory with one shell command. CC0 |
 
