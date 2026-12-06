@@ -37,8 +37,8 @@
     <td width="88" align="center" valign="top">
       <a href="https://github.com/team-mirae/ikarosu">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-icon-dark.svg">
-          <img src="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-icon-light.svg" width="64" height="64" alt="ikarosu">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/ikarosu-icon-dark.svg">
+          <img src="assets/ikarosu-icon-light.svg" width="64" height="64" alt="ikarosu">
         </picture>
       </a>
     </td>
