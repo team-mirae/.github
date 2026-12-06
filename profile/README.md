@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td width="88" align="center" valign="top">
-      <a href="https://github.com/team-mirae/bada"><img src="https://raw.githubusercontent.com/team-mirae/bada/dev-latest/docs/logo/bada-icon.svg" width="64" alt="bada"></a>
+      <a href="https://github.com/team-mirae/bada"><img src="https://raw.githubusercontent.com/team-mirae/bada/dev-latest/docs/logo/bada-icon.svg" width="64" height="64" alt="bada"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/team-mirae/bada">bada</a> <sub>바다 · バダ</sub></h3>
@@ -37,8 +37,8 @@
     <td width="88" align="center" valign="top">
       <a href="https://github.com/team-mirae/ikarosu">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/ikarosu/main/docs/logo/ikarosu-icon-dark.svg">
-          <img src="https://raw.githubusercontent.com/team-mirae/ikarosu/main/docs/logo/ikarosu-icon-light.svg" width="64" alt="ikarosu">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-icon-dark.svg">
+          <img src="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-icon-light.svg" width="64" height="64" alt="ikarosu">
         </picture>
       </a>
     </td>
@@ -51,7 +51,7 @@
   </tr>
   <tr>
     <td width="88" align="center" valign="top">
-      <a href="https://musica.teammirae.com"><img src="https://raw.githubusercontent.com/team-mirae/musica/main/brand/mark.svg" width="64" alt="musica"></a>
+      <a href="https://musica.teammirae.com"><img src="https://raw.githubusercontent.com/team-mirae/musica/main/brand/mark.svg" width="64" height="64" alt="musica"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/team-mirae/musica">musica</a></h3>
