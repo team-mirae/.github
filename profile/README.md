@@ -35,6 +35,24 @@
   </tr>
   <tr>
     <td width="88" align="center" valign="top">
+      <a href="https://github.com/team-mirae/zenteru"><img src="https://raw.githubusercontent.com/team-mirae/zenteru/main/docs/logo.png" width="64" height="64" alt="zenteru"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/zenteru">zenteru</a> <sub>젠테루 · ゼンテール</sub></h3>
+      A macOS terminal with first-class 全角 (zenkaku) support, rendered with Metal. 한글, 日本語 and other wide characters take two cells everywhere, from the grid and cursor to IME preedit and selection. Chrome-style tabs, editing by <a href="https://github.com/team-mirae/zencode">zencode</a> letterblocks, and an iTerm2-style Python plugin API. MIT.
+      <br><br>
+      <a href="https://github.com/team-mirae/zenteru#install">Install</a> · <a href="https://github.com/team-mirae/zenteru/releases">Releases</a> · <a href="https://github.com/team-mirae/zenteru-plugins">Plugins</a>
+    </td>
+  </tr>
+</table>
+
+## ikarosu <sub>イカロス</sub>
+
+Custom firmware for HHKB and REALFORCE keyboards.
+
+<table>
+  <tr>
+    <td width="88" align="center" valign="top">
       <a href="https://github.com/team-mirae/ikarosu">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-icon-dark.svg">
@@ -67,13 +85,16 @@
   </tr>
   <tr>
     <td width="88" align="center" valign="top">
-      <a href="https://github.com/team-mirae/zenteru"><img src="https://raw.githubusercontent.com/team-mirae/zenteru/main/docs/logo.png" width="64" height="64" alt="zenteru"></a>
+      <a href="https://github.com/team-mirae/ikarosu-rc1">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-rc1-icon-dark.svg">
+          <img src="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-rc1-icon-light.svg" width="64" height="64" alt="ikarosu-rc1">
+        </picture>
+      </a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/team-mirae/zenteru">zenteru</a> <sub>젠테루 · ゼンテール</sub></h3>
-      A macOS terminal with first-class 全角 (zenkaku) support, rendered with Metal. 한글, 日本語 and other wide characters take two cells everywhere, from the grid and cursor to IME preedit and selection. Chrome-style tabs, editing by <a href="https://github.com/team-mirae/zencode">zencode</a> letterblocks, and an iTerm2-style Python plugin API. MIT.
-      <br><br>
-      <a href="https://github.com/team-mirae/zenteru#install">Install</a> · <a href="https://github.com/team-mirae/zenteru/releases">Releases</a> · <a href="https://github.com/team-mirae/zenteru-plugins">Plugins</a>
+      <h3><a href="https://github.com/team-mirae/ikarosu-rc1">ikarosu-rc1</a> <sub>イカロスRC1</sub></h3>
+      Custom firmware for the REALFORCE RC1 (JIS, C1HJ), the sibling of ikarosu and ikarosu-studio. Stub: nothing is a keyboard firmware yet, and the research so far lives in <a href="https://github.com/team-mirae/openhhkb/tree/main/analysis/realforce-rc1-jis">openhhkb</a>. MIT.
     </td>
   </tr>
 </table>
