@@ -51,6 +51,22 @@
   </tr>
   <tr>
     <td width="88" align="center" valign="top">
+      <a href="https://github.com/team-mirae/ikarosu-studio">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-studio-icon-dark.svg">
+          <img src="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/ikarosu-studio-icon-light.svg" width="64" height="64" alt="ikarosu-studio">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/ikarosu-studio">ikarosu-studio</a> <sub>イカロスStudio</sub></h3>
+      Custom firmware for the HHKB Studio (JIS, PD-ID120), the sibling of ikarosu. In research: the reference test firmware installs and uninstalls cleanly through PFU's own updater, and a clean-room rewrite in C is planned. MIT.
+      <br><br>
+      <a href="https://github.com/team-mirae/ikarosu-studio/blob/main/CAUTION.md">Read before installing</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="88" align="center" valign="top">
       <a href="https://github.com/team-mirae/zenteru"><img src="https://raw.githubusercontent.com/team-mirae/zenteru/main/docs/logo.png" width="64" height="64" alt="zenteru"></a>
     </td>
     <td valign="top">
