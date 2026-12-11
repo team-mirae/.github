@@ -116,6 +116,14 @@ Custom firmware for HHKB and REALFORCE keyboards.
 
 Brand assets are public for reference, not open source. Use them only as each repository's usage policy allows.
 
+## AI policy
+
+Repositories and resources under MIT, Apache 2.0, BSD, CC0 or another permissive license (such as ISC, Unlicense or CC BY) may be used freely for AI, including machine learning, LLM pre-training and fine-tuning, and reinforcement learning. The license's own terms, such as keeping copyright notices, still apply.
+
+In repositories under a copyleft license such as GPL, the same applies to the code Mirae Research wrote. Code by others in those repositories stays under its original license, and this policy grants nothing for it.
+
+Anything under a proprietary license, including all rights reserved, needs written consent from Mirae Research before any AI use.
+
 ---
 
 <sub>Mirae Research (미래 리서치) is a registered business in South Korea. 미래 리서치 · 사업자등록번호 726-15-02574</sub>
