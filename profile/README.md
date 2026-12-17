@@ -99,6 +99,29 @@ Custom firmware for HHKB and REALFORCE keyboards.
   </tr>
 </table>
 
+## kibodo <sub>キーボード</sub>
+
+Touch typing for HHKB JIS purists.
+
+<table>
+  <tr>
+    <td width="88" align="center" valign="top">
+      <a href="https://github.com/team-mirae/kibodo">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/kibodo-icon-dark.svg">
+          <img src="https://raw.githubusercontent.com/team-mirae/.github/main/profile/assets/kibodo-icon-light.svg" width="64" height="64" alt="kibodo">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/team-mirae/kibodo">kibodo</a></h3>
+      Adaptive touch-typing lessons drawn on the keyboard you own: the HHKB Professional JP, the REALFORCE RC1 JIS, and their equivalents, with Control left of A. Modern and classic English word lists, real code from bada, and public-domain literature. Raw CPM, optional passkey accounts, no ads. Based on <a href="https://github.com/aradzie/keybr.com">keybr.com</a>. AGPL-3.0.
+      <br><br>
+      <a href="https://kibodo.teammirae.com">Start typing</a>
+    </td>
+  </tr>
+</table>
+
 ## Utilities for everyone
 
 | | |
