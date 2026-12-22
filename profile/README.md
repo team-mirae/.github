@@ -28,10 +28,10 @@
 <table>
   <tr>
     <td width="88" align="center" valign="top">
-      <a href="https://subspace.tokyo"><img src="https://raw.githubusercontent.com/team-mirae/subspace/main/brand/mark-tile.svg" width="64" height="64" alt="subspace"></a>
+      <a href="https://github.com/team-mirae/subspace"><img src="https://raw.githubusercontent.com/team-mirae/subspace/main/brand/mark-tile.svg" width="64" height="64" alt="subspace"></a>
     </td>
     <td valign="top">
-      <h3><a href="https://subspace.tokyo">subspace</a></h3>
+      <h3><a href="https://github.com/team-mirae/subspace">subspace</a></h3>
       A mesh VPN you run yourself. It connects laptops, servers and containers in one private network over WireGuard, with a post-quantum key exchange (P-521 and ML-KEM-1024 together), sign-in with security keys, trust zones and SSH by identity. Every part runs on your own hosts; there is no hosted service. Nodes run on macOS (Apple silicon) and Linux. Written in Go with the standard library and nothing else. BSD-2-Clause.
       <br><br>
       <a href="https://subspace.tokyo">Website</a> · <a href="https://github.com/team-mirae/subspace">Source</a> · <a href="https://github.com/team-mirae/subspace/blob/main/docs/setup.md">Set up a network</a>
