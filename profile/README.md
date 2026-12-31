@@ -177,7 +177,7 @@ Related: [openhhkb](https://github.com/team-mirae/openhhkb), open-source tools f
 | | |
 | --- | --- |
 | [**team-mirae**](https://github.com/team-mirae/team-mirae) | Corporate identity of Mirae Research: guidelines, design tokens and logo files (EN, 국문, 日本語) |
-| [**icx**](https://github.com/team-mirae/icx) | Brand identity of Inner Circle Excavations `<ICX>`, an EVE Online alliance. Homepage: [icx.teammirae.com](https://icx.teammirae.com) |
+| [**icx**](https://github.com/team-mirae/icx) | Brand identity of Inner Circle Excavations `<ICX>`, an EVE Online alliance. Homepage: [highsec.dev](https://highsec.dev) |
 
 Brand assets are public for reference, not open source. Use them only as each repository's usage policy allows.
 
